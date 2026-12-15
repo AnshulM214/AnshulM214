@@ -2,6 +2,12 @@
 
 # Project notes
 
+## Thermodynamics
+
+I wanted to heat a cup of water by 30°C in ten minutes under a 100 W lamp. My first reflector managed 5.5°C. With a parabolic bowl and a small adjustment to the cup height, I got a 27.3°C rise with the lamp at 40 cm.
+
+Then I raised the lamp to 50 cm. The temperature rise dropped to 18.7°C. I couldn’t choose the lamp height at a tournament, so I started tracking where the bright band of reflected light landed on the cup. I printed another bowl and built a stand that let me adjust the cup height.
+
 ## Hovercraft 2027
 
 I wanted to be able to make a useful adjustment after one run on a track I’d never seen before. If I finished early, how much should I change the timing for the next run?
