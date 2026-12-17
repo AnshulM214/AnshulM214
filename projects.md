@@ -18,7 +18,7 @@ That also made me look more closely at [how I was measuring time](#infrared-phot
 
 ## Electric Vehicle 2026
 
-Our team went through four builds. We started with a custom prototype and eventually used a Tektite kit with upgraded encoders. I worked on the code that used wheel rotation to track distance and control speed.
+My partner led the mechanical work and I led the programming across four builds. We started with a custom prototype and eventually used a Tektite kit with upgraded encoders. I used wheel rotation to track distance and control speed.
 
 One challenge was getting the vehicle through a gap between two cans. A straight run gave me one number to check at the end. With the cans in place, I also had to care about where the vehicle was partway through the run.
 
